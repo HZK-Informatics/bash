@@ -1,1 +1,23 @@
+# Temporary editor and system files
+*.swp
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
 
+# Log and log files
+*.log
+out.txt
+err.txt
+
+# Personal IDE/Editor Settings
+.vscode/
+.idea/
+
+# Sensitive information, must not be uploaded under any circumstances
+# API keys, passwords, or tokens to be used in scripts
+.env
+*.pem
+*.key
+config.private.sh
+credentials/
